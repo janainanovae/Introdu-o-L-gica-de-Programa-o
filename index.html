@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogo de Adivinhação</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container">
+        <h1>Jogo de Adivinhação</h1>
+        <p class="descricao">
+            Tente adivinhar o número secreto entre <strong>1</strong> e <strong>100</strong>.
+        </p>
+
+        <div class="input-group">
+            <input type="number" id="palpite" placeholder="Digite seu palpite" min="1" max="100">
+            <button id="btnChutar">Chutar</button>
+        </div>
+
+        <p id="mensagem" class="mensagem">Boa sorte! Faça seu primeiro chute.</p>
+        <p id="tentativas" class="tentativas">Tentativas restantes: 10</p>
+
+        <button id="btnReiniciar" class="btn-reiniciar hidden">Jogar Novamente</button>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
